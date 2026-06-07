@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📘 Manual Interactivo: Ensamblaje de Computadora</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <!-- Encabezado Principal -->
+        <header class="cabecera">
+            <div class="contenido-cabecera">
+                <h1 class="titulo-principal">
+                    <span class="icono-titulo">🔧</span>
+                    Manual Interactivo de Ensamblaje
+                </h1>
+                <p class="subtitulo">Aprende paso a paso, con explicaciones claras y guía visual interactiva</p>
+                <div class="decoracion"></div>
+            </div>
+        </header>
+
+        <!-- Menú de Navegación -->
+        <nav class="navegacion">
+            <div class="menu-contenedor">
+                <button class="boton-paso activo" data-paso="1">
+                    <span class="numero-paso">1</span> Preparación
+                </button>
+                <button class="boton-paso" data-paso="2">
+                    <span class="numero-paso">2</span> Procesador
+                </button>
+                <button class="boton-paso" data-paso="3">
+                    <span class="numero-paso">3</span> Memoria RAM
+                </button>
+                <button class="boton-paso" data-paso="4">
+                    <span class="numero-paso">4</span> Placa Madre
+                </button>
+                <button class="boton-paso" data-paso="5">
+                    <span class="numero-paso">5</span> Fuente y Gabinete
+                </button>
+                <button class="boton-paso" data-paso="6">
+                    <span class="numero-paso">6</span> Conexiones Finales
+                </button>
+            </div>
+        </nav>
+
+        <!-- Contenido de los Pasos -->
+        <main class="contenido-principal">
+            <!-- PASO 1 -->
+            <section class="seccion-paso activa" id="paso1">
+                <div class="tarjeta-contenido">
+                    <div class="cabecera-paso">
+                        <h2 class="titulo-paso">📌 Paso 1: Preparación y Herramientas</h2>
+                        <div class="barra-progreso"></div>
+                    </div>
+                    
+                    <div class="grid-contenido">
+                        <div class="texto-descriptivo">
+                            <p class="parrafo-principal">Antes de empezar el ensamblaje, es fundamental tener todo listo y el espacio de trabajo preparado para evitar errores o daños en los componentes.</p>
+                            
+                            <h3 class="subtitulo-seccion">🛠️ Herramientas necesarias:</h3>
+                            <ul class="lista-elementos">
+                                <li><strong>Destornillador Phillips #2:</strong> El más común para atornillar todos los componentes.</li>
+                                <li><strong>Pulsera antiestática:</strong> Protege las piezas de la electricidad estática de tu cuerpo.</li>
+                                <li><strong>Superficie plana y limpia:</strong> Una mesa grande, sin alfombra y bien iluminada.</li>
+                                <li><strong>Recipiente para tornillos:</strong> Para no perder ninguna pieza pequeña.</li>
+                            </ul>
+
+                            <div class="caja-aviso">
+                                ⚠️ <strong>IMPORTANTE:</strong> Toca una parte metálica del gabinete antes de manipular cualquier pieza para descargar electricidad estática.
+                            </div>
+                        </div>
+
+                        <div class="contenedor-imagen">
+                            <img src="imagenes/herramientas.jpg" alt="Herramientas necesarias para armar PC" class="imagen-paso">
+                            <div class="pie-imagen">Espacio de trabajo ordenado y seguro</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PASO 2 -->
+            <section class="seccion-paso" id="paso2">
+                <div class="tarjeta-contenido">
+                    <div class="cabecera-paso">
+                        <h2 class="titulo-paso">⚙️ Paso 2: Instalación del Procesador (CPU)</h2>
+                        <div class="barra-progreso"></div>
+                    </div>
+                    
+                    <div class="grid-contenido">
+                        <div class="texto-descriptivo">
+                            <p class="parrafo-principal">El procesador es el cerebro de la computadora. Es una pieza muy delicada, así que debes manipularla con mucho cuidado y sin tocar los contactos dorados.</p>
+                            
+                            <h3 class="subtitulo-seccion">📝 Pasos detallados:</h3>
+                            <ol class="lista-pasos">
+                                <li>Abre la palanca de sujeción del zócalo en la placa madre.</li>
+                                <li>Identifica la marca triangular en una esquina del procesador y en el zócalo.</li>
+                                <li>Baja la palanca suavemente hasta trabar el procesador en su lugar.</li>
+                                <li>Coloca la pasta térmica (una gota pequeña en el centro) y luego el disipador.</li>
+                            </ol>
+
+                            <div class="caja-aviso">
+                                🚫 <strong>NO FUERCES NADA:</strong> Si no entra fácil, revisa que esté bien alineado. Nunca presiones fuerte.
+                            </div>
+                        </div>
+
+                        <div class="contenedor-imagen">
+                            <img src="imagenes/cpu.jpg" alt="Instalación del procesador en la placa madre" class="imagen-paso">
+                            <div class="pie-imagen">Alineación correcta de las marcas</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PASO 3 -->
+            <section class="seccion-paso" id="paso3">
+                <div class="tarjeta-contenido">
+                    <div class="cabecera-paso">
+                        <h2 class="titulo-paso">🧠 Paso 3: Instalación de la Memoria RAM</h2>
+                        <div class="barra-progreso"></div>
+                    </div>
+                    
+                    <div class="grid-contenido">
+                        <div class="texto-descriptivo">
+                            <p class="parrafo-principal">La memoria RAM es donde la computadora guarda la información que está usando en ese momento. Es muy fácil de instalar y hace una gran diferencia en la velocidad.</p>
+                            
+                            <h3 class="subtitulo-seccion">💡 Consejos clave:</h3>
+                            <ul class="lista-elementos">
+                                <li>Abre las pestañas laterales de las ranuras de memoria.</li>
+                                <li>Observa la muesca central: solo entra en una posición.</li>
+                                <li>Presiona con firmeza por los dos extremos hasta escuchar un <em>CLIC</em> fuerte. Las pestañas se cerrarán solas.</li>
+                                <li>Si usas dos módulos, colócalos en ranuras alternas (consulta el manual de tu placa).</li>
+                            </ul>
+
+                            <div class="caja-info">
+                                ✅ <strong>DATO:</strong> Cuanta más memoria, más programas podrás abrir al mismo tiempo sin que se ponga lento.
+                            </div>
+                        </div>
+
+                        <div class="contenedor-imagen">
+                            <img src="imagenes/ram.jpg" alt="Colocación de memoria RAM" class="imagen-paso">
+                            <div class="pie-imagen">El sonido del "clic" confirma que está bien puesta</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PASO 4 -->
+            <section class="seccion-paso" id="paso4">
+                <div class="tarjeta-contenido">
+                    <div class="cabecera-paso">
+                        <h2 class="titulo-paso">🖥️ Paso 4: Fijar Placa Madre al Gabinete</h2>
+                        <div class="barra-progreso"></div>
+                    </div>
+                    
+                    <div class="grid-contenido">
+                        <div class="texto-descriptivo">
+                            <p class="parrafo-principal">Ya tenemos la placa madre con el procesador y la memoria. Ahora vamos a fijarla dentro de la caja o gabinete, asegurando que no toque directamente el metal para evitar cortocircuitos.</p>
+                            
+                            <h3 class="subtitulo-seccion">🔩 Procedimiento:</h3>
+                            <ol class="lista-pasos">
+                                <li>Coloca los separadores metálicos (bridas) en el fondo del gabinete, alineados con los orificios de la placa.</li>
+                                <li>Quita las tapas traseras según los puertos de tu placa.</li>
+                                <li>Introduce la placa con cuidado, encajando primero los conectores traseros.</li>
+                                <li>Atornilla cada punto con suavidad hasta que quede firme, sin apretar demasiado.</li>
+                            </ol>
+
+                            <div class="caja-aviso">
+                                ⚠️ <strong>NO OLVIDES:</strong> Si no pones los separadores, la placa se quemará al tocar el metal del gabinete.
+                            </div>
+                        </div>
+
+                        <div class="contenedor-imagen">
+                            <img src="imagenes/placa.jpg" alt="Placa madre instalada en el gabinete" class="imagen-paso">
+                            <div class="pie-imagen">Fijación segura y alineada</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PASO 5 -->
+            <section class="seccion-paso" id="paso5">
+                <div class="tarjeta-contenido">
+                    <div class="cabecera-paso">
+                        <h2 class="titulo-paso">🔌 Paso 5: Instalar Fuente de Poder</h2>
+                        <div class="barra-progreso"></div>
+                    </div>
+                    
+                    <div class="grid-contenido">
+                        <div class="texto-descriptivo">
+                            <p class="parrafo-principal">La fuente entrega energía a todos los componentes. Debe ser potente y de buena calidad para proteger tu inversión. Se coloca generalmente en la parte inferior o trasera.</p>
+                            
+                            <h3 class="subtitulo-seccion">🔌 Conexiones principales:</h3>
+                            <ul class="lista-elementos">
+                                <li><strong>Conector Principal 24 pines:</strong> El más grande, va directo a la placa madre.</li>
+                                <li><strong>Conector CPU 4/8 pines:</strong> Para alimentar al procesador, arriba a la izquierda.</li>
+                                <li><strong>Conectores SATA:</strong> Para discos duros y unidades ópticas.</li>
+                                <li><strong>Conectores PCIe:</strong> Si tienes tarjeta de video potente, necesita su propia energía.</li>
+                            </ul>
+
+                            <div class="caja-info">
+                                💡 <strong>CONSEJO:</strong> Ordena los cables con bridas o correas para que el aire circule mejor y se vea más limpio.
+                            </div>
+                        </div>
+
+                        <div class="contenedor-imagen">
+                            <img src="imagenes/fuente.jpg" alt="Fuente de poder y conexiones" class="imagen-paso">
+                            <div class="pie-imagen">Instalación y gestión de cables</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PASO 6 -->
+            <section class="seccion-paso" id="paso6">
+                <div class="tarjeta-contenido">
+                    <div class="cabecera-paso">
+                        <h2 class="titulo-paso">✅ Paso 6: Conexiones Finales y Revisión</h2>
+                        <div class="barra-progreso"></div>
+                    </div>
+                    
+                    <div class="grid-contenido">
+                        <div class="texto-descriptivo">
+                            <p class="parrafo-principal">Ya casi terminamos. Solo falta conectar los botones del frente, los ventiladores y revisar que todo esté bien conectado antes de cerrar la caja.</p>
+                            
+                            <h3 class="subtitulo-seccion">🔎 Lista de verificación:</h3>
+                            <ul class="lista-elementos">
+                                <li><strong>Botones Frontales:</strong> Encendido, reinicio, luces LED (ver el diagrama de tu manual).</li>
+                                <li><strong>Ventiladores:</strong> Conectados a la placa o a la fuente para que se enfríe bien.</li>
+                                <li><strong>Audio y USB del frente:</strong> Cables pequeños y delgados, suelen ir juntos.</li>
+                                <li><strong>Revisión final:</strong> Tira suavemente de cada cable para ver si está bien enchufado.</li>
+                            </ul>
+
+                            <div class="caja-exito">
+                                🎉 <strong>¡LISTO!</strong> Conecta monitor, teclado, ratón y corriente. Si todo está bien, ¡tu PC encenderá y estará lista para usar!
+                            </div>
+                        </div>
+
+                        <div class="contenedor-imagen">
+                            <img src="imagenes/final.jpg" alt="Conexiones internas terminadas" class="imagen-paso">
+                            <div class="pie-imagen">Todo ordenado y listo para arrancar</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Pie de página -->
+        <footer class="pie-pagina">
+            <p>Manual Interactivo de Ensamblaje | Diseñado para aprender de forma sencilla y segura</p>
+        </footer>
+    </div>
+
+    <script src="codigo.js"></script>
+</body>
+</html>

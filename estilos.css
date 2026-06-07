@@ -1,0 +1,353 @@
+/* ==============================================
+   CONFIGURACIÓN GENERAL Y FUENTES
+============================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primario: #165DFF;
+    --color-secundario: #36CFC0;
+    --color-acento: #FF7D00;
+    --color-fondo: #F5F7FA;
+    --color-blanco: #FFFFFF;
+    --color-texto: #1D2129;
+    --color-texto-claro: #86909C;
+    --color-borde: #E5E6EB;
+    --sombra-suave: 0 2px 12px rgba(0, 0, 0, 0.08);
+    --sombra-media: 0 4px 20px rgba(22, 93, 255, 0.12);
+    --radio-borde: 16px;
+    --radio-borde-pequeño: 8px;
+    --transicion: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* ==============================================
+   CONTENEDOR PRINCIPAL
+============================================== */
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ==============================================
+   CABECERA PRINCIPAL
+============================================== */
+.cabecera {
+    background: linear-gradient(135deg, var(--color-primario) 0%, #4080FF 100%);
+    color: var(--color-blanco);
+    padding: 3rem 2rem;
+    border-radius: 0 0 var(--radio-borde) var(--radio-borde);
+    margin-bottom: 2rem;
+    box-shadow: var(--sombra-media);
+    position: relative;
+    overflow: hidden;
+}
+
+.cabecera::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 60%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.08);
+    transform: rotate(15deg);
+    border-radius: 20px;
+}
+
+.contenido-cabecera {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.icono-titulo {
+    font-size: 2.2rem;
+}
+
+.subtitulo {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    opacity: 0.92;
+    font-weight: 300;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ==============================================
+   MENÚ DE NAVEGACIÓN
+============================================== */
+.navegacion {
+    margin-bottom: 2.5rem;
+    background: var(--color-blanco);
+    padding: 1rem;
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra-suave);
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+}
+
+.menu-contenedor {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.boton-paso {
+    background: transparent;
+    border: 2px solid transparent;
+    color: var(--color-texto);
+    padding: 0.8rem 1.4rem;
+    border-radius: var(--radio-borde-pequeño);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transicion);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.boton-paso:hover {
+    background: rgba(22, 93, 255, 0.06);
+    color: var(--color-primario);
+    transform: translateY(-2px);
+}
+
+.boton-paso.activo {
+    background: var(--color-primario);
+    color: var(--color-blanco);
+    box-shadow: 0 4px 12px rgba(22, 93, 255, 0.25);
+}
+
+.numero-paso {
+    background: rgba(255, 255, 255, 0.25);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.boton-paso.activo .numero-paso {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* ==============================================
+   ESTILOS DE LOS PASOS / SECCIONES
+============================================== */
+.contenido-principal {
+    margin-bottom: 4rem;
+}
+
+.seccion-paso {
+    display: none;
+    animation: aparecer 0.5s ease-out forwards;
+}
+
+.seccion-paso.activa {
+    display: block;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tarjeta-contenido {
+    background: var(--color-blanco);
+    border-radius: var(--radio-borde);
+    padding: 2.5rem;
+    box-shadow: var(--sombra-suave);
+    border: 1px solid var(--color-borde);
+    transition: var(--transicion);
+}
+
+.tarjeta-contenido:hover {
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+}
+
+.cabecera-paso {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid rgba(22, 93, 255, 0.1);
+}
+
+.titulo-paso {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: var(--color-primario);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.barra-progreso {
+    height: 4px;
+    width: 100px;
+    background: linear-gradient(90deg, var(--color-primario), var(--color-secundario));
+    border-radius: 2px;
+}
+
+/* ==============================================
+   GRID Y CONTENIDO
+============================================== */
+.grid-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .grid-contenido {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+.parrafo-principal {
+    font-size: 1.05rem;
+    margin-bottom: 1.8rem;
+    color: var(--color-texto);
+}
+
+.subtitulo-seccion {
+    font-size: 1.2rem;
+    color: var(--color-secundario);
+    margin: 1.5rem 0 0.8rem;
+    font-weight: 600;
+}
+
+.lista-elementos, .lista-pasos {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.lista-elementos li, .lista-pasos li {
+    margin-bottom: 0.7rem;
+    position: relative;
+}
+
+.lista-elementos li::marker {
+    color: var(--color-secundario);
+}
+
+/* ==============================================
+   CAJAS DE AVISO / INFO / ÉXITO
+============================================== */
+.caja-aviso, .caja-info, .caja-exito {
+    padding: 1rem 1.2rem;
+    border-radius: var(--radio-borde-pequeño);
+    margin: 1.2rem 0;
+    border-left: 4px solid;
+    font-weight: 400;
+}
+
+.caja-aviso {
+    background: #FFF7E6;
+    border-color: var(--color-acento);
+    color: #B45309;
+}
+
+.caja-info {
+    background: #E6F4FF;
+    border-color: var(--color-primario);
+    color: #0A4EBF;
+}
+
+.caja-exito {
+    background: #E6FFFA;
+    border-color: var(--color-secundario);
+    color: #06766D;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* ==============================================
+   IMÁGENES
+============================================== */
+.contenedor-imagen {
+    text-align: center;
+}
+
+.imagen-paso {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio-borde);
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicion);
+    border: 4px solid var(--color-blanco);
+}
+
+.imagen-paso:hover {
+    transform: scale(1.02);
+    box-shadow: var(--sombra-media);
+}
+
+.pie-imagen {
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    color: var(--color-texto-claro);
+    font-style: italic;
+}
+
+/* ==============================================
+   PIE DE PÁGINA
+============================================== */
+.pie-pagina {
+    text-align: center;
+    padding: 2rem;
+    color: var(--color-texto-claro);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--color-borde);
+    margin-top: 2rem;
+}
+
+/* ==============================================
+   RESPONSIVE (ADAPTADO A CELULARES)
+============================================== */
+@media (max-width: 600px) {
+    .cabecera {
+        padding: 2rem 1rem;
+    }
+
+    .tarjeta-contenido {
+        padding: 1.5rem;
+    }
+
+    .boton-paso {
+        flex: 1 1 calc(50% - 0.5rem);
+        justify-content: center;
+    }
+}
